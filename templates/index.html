@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{{url_for('static', filename='css/style.css')}}">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cephas Property Solutions</title>
+</head>
+<body>
+<nav>
+    <div class="logo">
+        <h1>Cephas Property Solutions</h1>
+    </div>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="home">
+    <div class="hero">
+        <h2>Your Trusted Property Solutions Partner</h2>
+        <p>We provide professional electrical, painting, cleaning, maintenance, and moving services across the UK.</p>
+        <a href="#contact">Get In Touch</a>
+    </div>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+        <div class="service-card">
+            <h3>Electrical Services</h3>
+            <p>Professional electrical installations and repairs.</p>
+        </div>
+        <div class="service-card">
+            <h3>Painting & Decorating</h3>
+            <p>High quality painting and decorating for your property</p>
+        </div>
+        <div class="service-card">
+            <h3>Property Maintenance</h3>
+            <p>Reliable maintenance and handyman services.</p>
+        </div>
+        <div class="service-card">
+            <h3>Removals & Moving</h3>
+            <p>Stress free moving and removal assistance.</p>
+        </div>
+        <div class="service-card">
+            <h3>Cleaning Services</h3>
+            <p>Thorough and professional cleaning services.</p>
+        </div>
+        <div class="service-card">
+            <h3>Construction & Property Improvement</h3>
+            <p>Quality Construction and property improvment solutions.</p>
+        </div>
+    </div>
+</section>
+<section id="about">
+    <div class="about-content">
+        <h2>About Us</h2>
+        <p> Cephas Property Solutions is a trusted property services company 
+            based in the UK. We are committed to delivering high quality serivces to
+            homeowners, landlords, and businesses across the country.
+        </p>
+        <p>With years of experience in the property industry, our team of 
+            skilled professionals is dedicated to providing relaible, afforadable, 
+            and efficient solutions for all your property needs
+        </p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2> Contact Us</h2>
+    <div class="contact-form">
+        <form action="/contact" method="post">
+            <input type="text" name="name" placeholder="Your Full Name" required>
+            <input type="email" name="email" placeholder="Your Email Address" required>
+            <input type="tel"   name="phone" placeholder="Your Phone Number" required>
+            <select name="service">
+                <option value="">Select a Service</option>
+                <option value="electrical">Electrical Services</option>
+                <option value="painting">Painting & Decorating</option>
+                <option value="maintenance">Property Maintenance</option>
+                <option value="removals">Removals & Moving</option>
+                <option value="cleaning">Cleaning Services</option>
+                <option value="construction">Construction & Property Improvement</option>
+            </select>
+            <textarea name="message" placeholder="Tell us about your project" rows="5"></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+
+    </div>
+</section>
+<footer>
+    <p>&copy; 2026 Cephas Property Solutions. All Rights Reserved</p>
+    <p> +44 7930 134720</p>
+</footer>
+
+</body>
+</html>
